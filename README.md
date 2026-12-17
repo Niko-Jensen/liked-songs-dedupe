@@ -21,8 +21,8 @@ Built after Spotify's February 2026 API migration: it uses the new `DELETE /me/l
   450 liked songs are not in any playlist (untouched).
 
   Preview (first 10):
-    - Kero Kero Bonito - Flamingo  [MEME | coolio]
-    - Queens of the Stone Age - Go With The Flow  [GUIMS | My Shazam Tracks]
+    - Kero Kero Bonito - Flamingo 
+    - Queens of the Stone Age - Go With The Flow
     ...
 ```
 
