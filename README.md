@@ -3,7 +3,6 @@
 ![Python 3.8+](https://img.shields.io/badge/python-3.8%2B-blue)
 ![No dependencies](https://img.shields.io/badge/dependencies-none-success)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
-![CI](https://github.com/Niko-Jensen/liked-songs-dedupe/actions/workflows/ci.yml/badge.svg)
 
 Tired of a Liked Songs list full of tracks that already live in your playlists? This tool finds every liked song that's already in one of your playlists and removes it from Liked Songs - **your playlists are never touched**.
 
